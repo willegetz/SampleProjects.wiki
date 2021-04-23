@@ -1,3 +1,3 @@
 Wiki Links
 
-- [https://github.com/willegetz/SampleProjects](Sample Projects)
+- [Sample Projects](https://github.com/willegetz/SampleProjects)
